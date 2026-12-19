@@ -20,8 +20,6 @@ let amallar= prompt('amallardan birini kiriting +,*,/,-');
             console.log(son1 / son2);
         }
         break;
-    default:
-        console.log('notugri amal kiritdingiz');
-        
+    
 
  }
