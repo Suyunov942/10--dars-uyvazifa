@@ -1,4 +1,4 @@
-let kun = prompt('1dan 7 gacha son kiriting');
+let kun = Number( prompt('1dan 7 gacha son kiriting'));
 
 switch(kun){
     case 1:
